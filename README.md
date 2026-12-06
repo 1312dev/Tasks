@@ -1,4 +1,6 @@
 <div align="center">
+  
+<a href='https://www.saashub.com/1312wrap-tasks?utm_source=badge&utm_campaign=badge&utm_content=1312wrap-tasks&badge_variant=color&badge_kind=approved' target='_blank'><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="1312Wrap Tasks badge" style="max-width: 150px;"/></a>
 
 <img src="media/screenshots/01-home.png" alt="Tasks — free task manager for small studios and freelancers: home screen with open tasks, monthly income and expenses, budget chart and efficiency" width="100%">
 
