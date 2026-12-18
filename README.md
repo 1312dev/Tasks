@@ -1,7 +1,5 @@
 <div align="center">
 
-<a href='https://www.saashub.com/1312wrap-tasks?utm_source=badge&utm_campaign=badge&utm_content=1312wrap-tasks&badge_variant=color&badge_kind=approved' target='_blank'><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="1312Wrap Tasks badge" style="max-width: 150px;"/></a>
-
 <img src="media/screenshots/01-home.png" alt="Tasks — free task manager for small studios and freelancers: home screen with open tasks, monthly income and expenses, budget chart and efficiency" width="100%">
 
 # Tasks — free task manager for small studios and freelancers
@@ -111,6 +109,8 @@ no paid plans, no analytics.
 
 ### Your data, your rules
 - **Local-first** — data lives on your computer, with automatic daily backups.
+- **Optional encryption on your computer** — the data file and backups can be encrypted with a key kept
+  by the system (macOS Keychain / Windows protected storage).
 - **Export and import** in one file. The export file never contains your Telegram bot token or server key, so it's safe to keep or share.
 - **Your own server (optional)** — a single Node.js file. Data is encrypted with your key (AES-256-GCM)
   before it leaves the app, and stays in sync between Macs and Windows PCs.
@@ -153,7 +153,8 @@ No account. Tasks works offline; the internet is only used for exchange rates, u
 and your own server (if you set one up).
 
 **Where is my data stored?**<br>
-On your computer, in the app's data folder, with daily backups. With your own server, data is encrypted on your device before it's sent.
+On your computer, in the app's data folder, with daily backups. You can turn on encryption of the data and backups
+on this computer (*Settings → Data*). With your own server, data is encrypted on your device before it's sent.
 
 **Can several people use it?**<br>
 Yes. One person keeps the workspace and the team gets tasks and digests in Telegram. With your own server,
@@ -169,8 +170,20 @@ English, Ukrainian and Russian — the app, the guide and the Telegram messages.
 
 ## Privacy
 
-Tasks has no accounts and no analytics. It goes online only to fetch exchange rates (ECB and NBU),
-check GitHub for updates, send to Telegram (if you turn it on) and talk to your own server (if you set one up).
+Tasks has no accounts, no telemetry and no analytics: it never sends your data or usage information anywhere.
+The app goes online only to these addresses:
+
+| Address | Why |
+|---|---|
+| `api.frankfurter.dev` | ECB exchange rates, once a day |
+| `bank.gov.ua` | National Bank of Ukraine exchange rates, once a day |
+| `api.github.com`, `github.com`, `raw.githubusercontent.com` | update checks and downloads, the banner in *Settings → Info* |
+| `api.telegram.org` | only if Telegram notifications are on |
+| your server | only if you connected one |
+
+Links to the website and social networks open in your browser only when you click them.
+Data on your computer is a plain JSON file unless you turn on *Settings → Data → Encrypt data on this computer*;
+disk encryption (FileVault, BitLocker) is a good idea either way.
 
 ## What's new
 
@@ -258,6 +271,8 @@ If Tasks helps your work, a ⭐ on this repository helps other studios find it.
 
 **Ваші дані**
 - Щоденні резервні копії, експорт та імпорт одним файлом. Файл експорту не містить токена бота й ключа сервера.
+- **Шифрування на компʼютері (за бажанням)** — файл даних і резервні копії шифруються ключем, який зберігає система
+  (Вʼязка ключів macOS / захищене сховище Windows).
 - **Власний сервер (за бажанням)** — один файл на Node.js, шифрування вашим ключем (AES-256-GCM), синхронізація між Mac і Windows.
 - Темна, світла або системна тема, девʼять кольорів акценту, три мови.
 - **Спокійна анімація** — розділ відкривається мʼяким входом раз за запуск: числа рахуються, графіки малюються.
@@ -284,13 +299,25 @@ If Tasks helps your work, a ⭐ on this repository helps other studios find it.
 
 **Tasks справді безкоштовний?** Так. Без платних тарифів, пробних періодів і реклами.<br>
 **Потрібен акаунт чи інтернет?** Ні. Інтернет потрібен лише для курсів валют, перевірки оновлень, Telegram і власного сервера — якщо ви їх увімкнете.<br>
-**Де зберігаються дані?** На вашому компʼютері, зі щоденними резервними копіями. На власному сервері — у зашифрованому вигляді.<br>
+**Де зберігаються дані?** На вашому компʼютері, зі щоденними резервними копіями; їх можна зашифрувати («Налаштування → Дані»). На власному сервері — у зашифрованому вигляді.<br>
 **Чи можна працювати командою?** Так: команда отримує завдання й дайджести в Telegram, а з власним сервером кілька компʼютерів бачать ті самі дані.
 
 ### Приватність
 
-У Tasks немає акаунтів і аналітики. В інтернет програма звертається лише по курси валют (ЄЦБ і НБУ),
-перевірку оновлень на GitHub, надсилання в Telegram (якщо ввімкнено) та обмін із вашим сервером (якщо налаштовано).
+У Tasks немає акаунтів, телеметрії й аналітики: програма нікуди не надсилає ваші дані й відомості про використання.
+В інтернет вона звертається лише за цими адресами:
+
+| Адреса | Навіщо |
+|---|---|
+| `api.frankfurter.dev` | курси ЄЦБ, раз на день |
+| `bank.gov.ua` | курси Національного банку України, раз на день |
+| `api.github.com`, `github.com`, `raw.githubusercontent.com` | перевірка й завантаження оновлень, банер у «Налаштування → Інформація» |
+| `api.telegram.org` | лише якщо ввімкнено сповіщення в Telegram |
+| ваш сервер | лише якщо ви його підключили |
+
+Посилання на сайт і соцмережі відкриваються в браузері лише коли ви на них натискаєте.
+Дані на компʼютері — звичайний файл JSON, якщо не ввімкнути «Налаштування → Дані → Шифрувати дані на цьому компʼютері»;
+шифрування диска (FileVault, BitLocker) варто ввімкнути в будь-якому разі.
 
 ### Розробник
 
