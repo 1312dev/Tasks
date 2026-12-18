@@ -1,6 +1,4 @@
 <div align="center">
-  
-<a href='https://www.saashub.com/1312wrap-tasks?utm_source=badge&utm_campaign=badge&utm_content=1312wrap-tasks&badge_variant=color&badge_kind=approved' target='_blank'><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="1312Wrap Tasks badge" style="max-width: 150px;"/></a>
 
 <img src="media/screenshots/01-home.png" alt="Tasks — free task manager for small studios and freelancers: home screen with open tasks, monthly income and expenses, budget chart and efficiency" width="100%">
 
@@ -114,6 +112,8 @@ no paid plans, no analytics.
 - **Export and import** in one file. The export file never contains your Telegram bot token or server key, so it's safe to keep or share.
 - **Your own server (optional)** — a single Node.js file. Data is encrypted with your key (AES-256-GCM)
   before it leaves the app, and stays in sync between Macs and Windows PCs.
+- **Calm motion** — sections open with a soft entrance once per launch: numbers count up, charts draw themselves.
+  Cards respond to the pointer, tabs glide. Turns off when the system asks to reduce motion.
 - **Three languages** — English, Ukrainian and Russian, switchable at any time.
 - **Updates from GitHub** — a new release shows up on the Home screen with an *Update* button.
 
@@ -172,8 +172,9 @@ check GitHub for updates, send to Telegram (if you turn it on) and talk to your 
 
 ## What's new
 
-See [Releases](https://github.com/1312dev/Tasks/releases) for the full history. Latest: a new developer contact card,
-confirmation before deleting, a safer export file, clearer amounts in the budget and a fixed switch in category settings.
+See [Releases](https://github.com/1312dev/Tasks/releases) for the full history. Latest — 2.3.0: a calm, living interface.
+Sections open with a soft entrance once per launch, numbers count up and charts draw themselves, cards respond
+to the pointer and tabs glide. Before that, 2.2.2 added a developer contact card, confirmation before deleting and a safer export file.
 
 ## Developer
 
@@ -257,6 +258,8 @@ If Tasks helps your work, a ⭐ on this repository helps other studios find it.
 - Щоденні резервні копії, експорт та імпорт одним файлом. Файл експорту не містить токена бота й ключа сервера.
 - **Власний сервер (за бажанням)** — один файл на Node.js, шифрування вашим ключем (AES-256-GCM), синхронізація між Mac і Windows.
 - Темна, світла або системна тема, девʼять кольорів акценту, три мови.
+- **Спокійна анімація** — розділ відкривається мʼяким входом раз за запуск: числа рахуються, графіки малюються.
+  Картки відгукуються на курсор, вкладки ковзають. Вимикається, якщо в системі ввімкнено зменшення руху.
 
 ### Встановлення
 
